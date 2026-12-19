@@ -1,42 +1,69 @@
-# Hi, I'm Yeasin Ahammed 👋
+<div align="center">
 
-**Product Manager in Dhaka, Bangladesh.** I build fintech and logistics products: payments, wallets, QR, credit, and settlement, for users who are often undocumented, thin-file, or new to digital services.
+# Yeasin Ahammed
 
-- 🚛 Product Manager at **Truck Lagbe** (truck-booking marketplace): wallet built from the ground up, Bangla QR, Bayna security deposit, marketplace credit, rating and retention systems
-- 🏭 Previously **Apon Bazaar** (garment-worker fintech: credit scoring that cut loan processing time by 67%) and **Tally Khata** (MSME payments and credit)
-- 🎓 Lead Instructor, Product Management Training at **Skill Jobs**, mentoring 500+ students; speaker at **Product Peers BD**
-- 🛠️ I prototype what I propose: every project below started as a product question and became a working build
+**Product Manager in Bangladesh** · Fintech · Payments · Wallet · Logistics · AI Products
 
-🌐 [yeasinahammed.com](https://yeasinahammed.com) · 💼 [LinkedIn](https://www.linkedin.com/in/yeasin-ahammed) · ✉️ pm@yeasinahammed.com
+[![Portfolio](https://img.shields.io/badge/yeasinahammed.com-0A2540?style=for-the-badge&logo=googlechrome&logoColor=white)](https://yeasinahammed.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yeasin-ahammed)
+[![Consulting](https://img.shields.io/badge/Product_Consulting-1F7A5C?style=for-the-badge)](https://yeasinahammed.com/consulting/)
+[![Insights](https://img.shields.io/badge/Insights_Articles-6C3CE9?style=for-the-badge)](https://yeasinahammed.com/insights/)
+[![Email](https://img.shields.io/badge/pm@yeasinahammed.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pm@yeasinahammed.com)
 
-## Projects
+📍 Dhaka, Bangladesh · 🚛 Product Manager @ **Truck Lagbe** · 🎓 Lead Instructor @ **Skill Jobs** · 🎤 Speaker @ **Product Peers BD**
 
-| Project | What it is | Live |
-| --- | --- | --- |
-| [voice-ai-platform](https://github.com/MrProbeM/voice-ai-platform) | Bangla-first Voice AI platform: full PRD (~200 requirements), business plan, and per-minute cost model | Prototype (hosted app) |
-| [flydesk-air-ticket](https://github.com/MrProbeM/flydesk-air-ticket) | Air-ticket booking MVP for Bangladesh: search, fares, bKash/Nagad/card checkout, e-ticket with PNR, plus the licensing and API plan | `index.html` in repo |
-| [merchant-pulse](https://github.com/MrProbeM/merchant-pulse) | Survey builder for merchant financing: Bangla/English surveys scored for credit teams, scores never shown to merchants | [yeasinahammed.com/merchant-pulse](https://yeasinahammed.com/merchant-pulse/) |
-| [yeasinahammed-portfolio](https://github.com/MrProbeM/yeasinahammed-portfolio) | Source of my portfolio site: consulting page, Insights articles, agent-ready layer (llms.txt, MCP card) | [yeasinahammed.com](https://yeasinahammed.com) |
-| [tl-alice](https://github.com/MrProbeM/tl-alice) | **Ticketing management system** for Truck Lagbe: WhatsApp/Messenger support inbox, trackable tickets, 13 roles, 58 permissions, webhooks, Data Lab | Prototype (hosted app) |
-| [tl-jira](https://github.com/MrProbeM/tl-jira) | **Project management system** for Truck Lagbe's product and engineering teams: Kanban + Scrum boards, sprints, JQL search, shared Firestore data | [yeasinahammed.com/jira](https://yeasinahammed.com/jira/) |
+</div>
 
-## AI Projects Week (13–19 December 2026)
+---
 
-One AI project shipped to GitHub every day for a week. Each is a working
-single-file demo with labelled sample data and honest limits stated in its
-README — rule/lexicon/keyword-based where that is what it is, never dressed
-up as trained ML.
+I build products for users who are often undocumented, thin-file, or new to digital services: truck owners, garment workers, and small merchants across Bangladesh. Payments, wallets, QR, credit, and settlement are my home ground, and I prototype what I propose, so most of what is pinned below started as a product question and became a working build.
+
+- 🚛 **Truck Lagbe** (truck-booking marketplace): wallet built from zero, Bangla QR payments, Bayna security deposit, marketplace credit, rating and retention systems, and **AI-Mohajaan**, a Bangla assistant that answers truck owners' questions from their own trip, payment, and earnings data
+- 🏭 **Apon Bazaar**: garment-worker fintech, including a credit-scoring model that cut loan processing time by 67%
+- 🧾 **Tally Khata**: payments and credit for MSME shops
+- 🎓 **Skill Jobs**: Lead Instructor for Product Management Training, mentoring 500+ students
+- 🎤 **Product Peers BD**: speaker and community contributor
+
+## 🤖 AI Projects Week, 13 to 19 December 2026
+
+One AI project shipped to GitHub every day for a week. Each is a working single-file demo with labelled sample data and honest limits in its README: rule, lexicon, or keyword based where that is what it is, never dressed up as trained ML.
 
 | Day | Project | What it does | Live demo |
 | --- | --- | --- | --- |
-| 1 | [ai-mohajaan-demo](https://github.com/MrProbeM/ai-mohajaan-demo) | Bangla AI assistant for truck owners: payments, challan, trips and earnings from their own data (sample data) | [Demo](https://mrprobem.github.io/ai-mohajaan-demo/) |
-| 2 | [voice-ai-platform](https://github.com/MrProbeM/voice-ai-platform) | Bangla-first Voice AI platform upgrade: agent analytics + smarter test-call replies | [yeasinahammed.com/voiceai](https://yeasinahammed.com/voiceai) |
-| 3 | [bangla-sentiment-analyzer](https://github.com/MrProbeM/bangla-sentiment-analyzer) | Bangla customer-feedback sentiment analysis for support and product teams | [Demo](https://mrprobem.github.io/bangla-sentiment-analyzer/) |
-| 4 | [explainable-credit-scoring](https://github.com/MrProbeM/explainable-credit-scoring) | Credit scoring for undocumented/thin-file workers, with every factor explained | [Demo](https://mrprobem.github.io/explainable-credit-scoring/) |
-| 5 | [pm-jd-resume-matcher](https://github.com/MrProbeM/pm-jd-resume-matcher) | Matches a PM job description against a resume: skill gaps, keyword coverage, fit score | [Demo](https://mrprobem.github.io/pm-jd-resume-matcher/) |
-| 6 | [truck-fare-predictor](https://github.com/MrProbeM/truck-fare-predictor) | Bangladesh truck fare estimate with factor-by-factor breakdown + 7-day demand outlook | [Demo](https://mrprobem.github.io/truck-fare-predictor/) |
-| 7 | [ai-meeting-notes](https://github.com/MrProbeM/ai-meeting-notes) | Meeting notes → summary, decisions, action items with owners and deadlines (English + Banglish cues) | [Demo](https://mrprobem.github.io/ai-meeting-notes/) |
+| 1 | [ai-mohajaan-demo](https://github.com/MrProbeM/ai-mohajaan-demo) | Bangla AI assistant for truck owners: payments, challan, trips, and earnings from their own data | [Demo](https://mrprobem.github.io/ai-mohajaan-demo/) |
+| 2 | [voice-ai-platform](https://github.com/MrProbeM/voice-ai-platform) | Bangla-first Voice AI platform: agent analytics and smarter test-call replies | [yeasinahammed.com/voiceai](https://yeasinahammed.com/voiceai) |
+| 3 | [bangla-sentiment-analyzer](https://github.com/MrProbeM/bangla-sentiment-analyzer) | Bangla and Banglish customer-feedback sentiment for support and product teams | [Demo](https://mrprobem.github.io/bangla-sentiment-analyzer/) |
+| 4 | [explainable-credit-scoring](https://github.com/MrProbeM/explainable-credit-scoring) | Credit scoring for undocumented, thin-file workers, with every factor explained | [Demo](https://mrprobem.github.io/explainable-credit-scoring/) |
+| 5 | [pm-jd-resume-matcher](https://github.com/MrProbeM/pm-jd-resume-matcher) | PM job description vs resume: match score, skill gaps, keyword coverage | [Demo](https://mrprobem.github.io/pm-jd-resume-matcher/) |
+| 6 | [truck-fare-predictor](https://github.com/MrProbeM/truck-fare-predictor) | Bangladesh truck fare estimate with factor breakdown and 7-day demand outlook | [Demo](https://mrprobem.github.io/truck-fare-predictor/) |
+| 7 | [ai-meeting-notes](https://github.com/MrProbeM/ai-meeting-notes) | Meeting notes to summary, decisions, and action items with owners and deadlines | [Demo](https://mrprobem.github.io/ai-meeting-notes/) |
 
-## How I work
+## 🛠️ Products and platforms
 
-Field-first: I visit the garment factories, shops, and truck stands my users work in, then turn what I see into specs engineers can build and metrics leadership can trust. Connecting the dots: tech × business × user = impact.
+| Project | What it is | Live |
+| --- | --- | --- |
+| [voice-ai-platform](https://github.com/MrProbeM/voice-ai-platform) | Bangla-first Voice AI platform: agents, knowledge base, test calls, analytics, billing, plus the full PRD, business plan, and per-minute cost model | [yeasinahammed.com/voiceai](https://yeasinahammed.com/voiceai) |
+| [flydesk-air-ticket](https://github.com/MrProbeM/flydesk-air-ticket) | Air-ticket booking MVP for Bangladesh: search, fares, bKash/Nagad/card checkout, e-ticket with PNR, plus licensing and API plan | Demo in repo |
+| [tl-alice](https://github.com/MrProbeM/tl-alice) | **Ticketing Management System**: WhatsApp/Messenger support inbox, trackable tickets, 13 roles, 58 permissions, webhooks, Data Lab | Prototype |
+| [tl-jira](https://github.com/MrProbeM/tl-jira) | **Project Management System**: Kanban and Scrum boards, sprints, JQL search, shared team data | [yeasinahammed.com/jira](https://yeasinahammed.com/jira/) |
+| [merchant-pulse](https://github.com/MrProbeM/merchant-pulse) | Survey builder for merchant financing: Bangla/English surveys scored for credit teams, scores never shown to merchants | [yeasinahammed.com/merchant-pulse](https://yeasinahammed.com/merchant-pulse/) |
+| [yeasinahammed-portfolio](https://github.com/MrProbeM/yeasinahammed-portfolio) | Source of my site: portfolio, consulting page, Insights articles, agent-ready layer (llms.txt, MCP card) | [yeasinahammed.com](https://yeasinahammed.com) |
+| [qsi-quality-soil-investigation](https://github.com/MrProbeM/qsi-quality-soil-investigation) | Client site for Quality Soil Investigation, a geotechnical company serving LGED, RHD, and JICA projects | [qsi-bdc.com](https://qsi-bdc.com) |
+
+## 🧭 How I work
+
+**Field-first.** I visit the garment factories, shops, and truck stands my users work in, then turn what I see into specs engineers can build and metrics leadership can trust.
+
+**Product × business × user.** Discovery, payments and settlement design, credit risk, marketplace dynamics, analytics, and AI product prototyping. I write PRDs, run experiments, and ship working demos to test ideas before asking a team to build them.
+
+**Teaching.** 500+ PM students mentored at Skill Jobs, plus talks and workshops with Product Peers BD. I write about all of it in [Insights](https://yeasinahammed.com/insights/).
+
+## 🤝 Work with me
+
+Product audit and strategy, 0-to-1 builds, fintech and payments, marketplace and logistics, PM mentorship and interview prep: [yeasinahammed.com/consulting](https://yeasinahammed.com/consulting/) · ✉️ pm@yeasinahammed.com
+
+<div align="center">
+
+*Bangladesh e product manei Yeasin Ahammed.* 🇧🇩
+
+</div>
