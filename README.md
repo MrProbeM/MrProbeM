@@ -24,9 +24,9 @@ I build products for users who are often undocumented, thin-file, or new to digi
 - 🎓 **Skill Jobs**: Lead Instructor for Product Management Training, mentoring 500+ students
 - 🎤 **Product Peers BD**: speaker and community contributor
 
-## 🤖 AI Projects Week, 13 to 19 December 2026
+## 🤖 AI Projects
 
-One AI project shipped to GitHub every day for a week. Each is a working single-file demo with labelled sample data and honest limits in its README: rule, lexicon, or keyword based where that is what it is, never dressed up as trained ML.
+Working single-file demos with labelled sample data and honest limits in each README: rule, lexicon, or keyword based where that is what it is, never dressed up as trained ML.
 
 | Day | Project | What it does | Live demo |
 | --- | --- | --- | --- |
