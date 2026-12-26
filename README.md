@@ -28,15 +28,17 @@ I build products for users who are often undocumented, thin-file, or new to digi
 
 Working single-file demos with labelled sample data and honest limits in each README: rule, lexicon, or keyword based where that is what it is, never dressed up as trained ML.
 
-| Day | Project | What it does | Live demo |
-| --- | --- | --- | --- |
-| 1 | [ai-mohajaan-demo](https://github.com/MrProbeM/ai-mohajaan-demo) | Bangla AI assistant for truck owners: payments, challan, trips, and earnings from their own data | [Demo](https://mrprobem.github.io/ai-mohajaan-demo/) |
-| 2 | [voice-ai-platform](https://github.com/MrProbeM/voice-ai-platform) | Bangla-first Voice AI platform: agent analytics and smarter test-call replies | [yeasinahammed.com/voiceai](https://yeasinahammed.com/voiceai) |
-| 3 | [bangla-sentiment-analyzer](https://github.com/MrProbeM/bangla-sentiment-analyzer) | Bangla and Banglish customer-feedback sentiment for support and product teams | [Demo](https://mrprobem.github.io/bangla-sentiment-analyzer/) |
-| 4 | [explainable-credit-scoring](https://github.com/MrProbeM/explainable-credit-scoring) | Credit scoring for undocumented, thin-file workers, with every factor explained | [Demo](https://mrprobem.github.io/explainable-credit-scoring/) |
-| 5 | [pm-jd-resume-matcher](https://github.com/MrProbeM/pm-jd-resume-matcher) | PM job description vs resume: match score, skill gaps, keyword coverage | [Demo](https://mrprobem.github.io/pm-jd-resume-matcher/) |
-| 6 | [truck-fare-predictor](https://github.com/MrProbeM/truck-fare-predictor) | Bangladesh truck fare estimate with factor breakdown and 7-day demand outlook | [Demo](https://mrprobem.github.io/truck-fare-predictor/) |
-| 7 | [ai-meeting-notes](https://github.com/MrProbeM/ai-meeting-notes) | Meeting notes to summary, decisions, and action items with owners and deadlines | [Demo](https://mrprobem.github.io/ai-meeting-notes/) |
+| Project | What it does | Live demo / article |
+| --- | --- | --- |
+| [bangla-voice-receptionist](https://github.com/MrProbeM/bangla-voice-receptionist) | Bangla AI voice receptionist for clinics, restaurants and logistics in Bangladesh: booking, lead capture, call logs | [Article](https://yeasinahammed.com/insights/bangla-voice-receptionist-bangladesh/) |
+| [dokaanai-whatsapp-agent](https://github.com/MrProbeM/dokaanai-whatsapp-agent) | WhatsApp AI agent for SME businesses in Bangladesh: Bangla orders, payment reminders, human handoff | [Article](https://yeasinahammed.com/insights/whatsapp-ai-agent-sme-bangladesh/) |
+| [ai-mohajaan-demo](https://github.com/MrProbeM/ai-mohajaan-demo) | Bangla AI assistant for truck owners: payments, challan, trips, and earnings from their own data | [Demo](https://mrprobem.github.io/ai-mohajaan-demo/) |
+| [voice-ai-platform](https://github.com/MrProbeM/voice-ai-platform) | Bangla-first Voice AI platform: agent analytics and smarter test-call replies | [yeasinahammed.com/voiceai](https://yeasinahammed.com/voiceai) |
+| [bangla-sentiment-analyzer](https://github.com/MrProbeM/bangla-sentiment-analyzer) | Bangla and Banglish customer-feedback sentiment for support and product teams | [Demo](https://mrprobem.github.io/bangla-sentiment-analyzer/) |
+| [explainable-credit-scoring](https://github.com/MrProbeM/explainable-credit-scoring) | Credit scoring for undocumented, thin-file workers, with every factor explained | [Demo](https://mrprobem.github.io/explainable-credit-scoring/) |
+| [pm-jd-resume-matcher](https://github.com/MrProbeM/pm-jd-resume-matcher) | PM job description vs resume: match score, skill gaps, keyword coverage | [Demo](https://mrprobem.github.io/pm-jd-resume-matcher/) |
+| [truck-fare-predictor](https://github.com/MrProbeM/truck-fare-predictor) | Bangladesh truck fare estimate with factor breakdown and 7-day demand outlook | [Demo](https://mrprobem.github.io/truck-fare-predictor/) |
+| [ai-meeting-notes](https://github.com/MrProbeM/ai-meeting-notes) | Meeting notes to summary, decisions, and action items with owners and deadlines | [Demo](https://mrprobem.github.io/ai-meeting-notes/) |
 
 ## 🛠️ Products and platforms
 
