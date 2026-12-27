@@ -39,6 +39,9 @@ Working single-file demos with labelled sample data and honest limits in each RE
 | [pm-jd-resume-matcher](https://github.com/MrProbeM/pm-jd-resume-matcher) | PM job description vs resume: match score, skill gaps, keyword coverage | [Demo](https://mrprobem.github.io/pm-jd-resume-matcher/) |
 | [truck-fare-predictor](https://github.com/MrProbeM/truck-fare-predictor) | Bangladesh truck fare estimate with factor breakdown and 7-day demand outlook | [Demo](https://mrprobem.github.io/truck-fare-predictor/) |
 | [ai-meeting-notes](https://github.com/MrProbeM/ai-meeting-notes) | Meeting notes to summary, decisions, and action items with owners and deadlines | [Demo](https://mrprobem.github.io/ai-meeting-notes/) |
+| [prd-copilot](https://github.com/MrProbeM/prd-copilot) | PRD draft generator: user stories, acceptance criteria, metrics, risks, pilot plan | Demo in repo |
+| [bangla-complaint-triage](https://github.com/MrProbeM/bangla-complaint-triage) | Bangla/Banglish complaint classifier: category, urgency, SLA, escalation, suggested reply | Demo in repo |
+| [sme-cashflow-forecaster](https://github.com/MrProbeM/sme-cashflow-forecaster) | SME 30-day cashflow forecast with baki credit risk and cash-gap warning | Demo in repo |
 
 ## 🛠️ Products and platforms
 
