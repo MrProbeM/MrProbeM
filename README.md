@@ -42,6 +42,7 @@ Working single-file demos with labelled sample data and honest limits in each RE
 | [prd-copilot](https://github.com/MrProbeM/prd-copilot) | PRD draft generator: user stories, acceptance criteria, metrics, risks, pilot plan | Demo in repo |
 | [bangla-complaint-triage](https://github.com/MrProbeM/bangla-complaint-triage) | Bangla/Banglish complaint classifier: category, urgency, SLA, escalation, suggested reply | Demo in repo |
 | [sme-cashflow-forecaster](https://github.com/MrProbeM/sme-cashflow-forecaster) | SME 30-day cashflow forecast with baki credit risk and cash-gap warning | Demo in repo |
+| [garment-payslip-checker](https://github.com/MrProbeM/garment-payslip-checker) | Garment worker payslip checker: basic, house rent, overtime, bonus, deductions — 2023 final wage table + labelled 2026 draft | [Demo](https://mrprobem.github.io/garment-payslip-checker/) |
 
 ## 🛠️ Products and platforms
 
