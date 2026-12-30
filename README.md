@@ -45,6 +45,7 @@ Working single-file demos with labelled sample data and honest limits in each RE
 | [garment-payslip-checker](https://github.com/MrProbeM/garment-payslip-checker) | Garment worker payslip checker: basic, house rent, overtime, bonus, deductions — 2023 final wage table + labelled 2026 draft | [Demo](https://mrprobem.github.io/garment-payslip-checker/) |
 | [electricity-bill-planner-bd](https://github.com/MrProbeM/electricity-bill-planner-bd) | Electricity bill + load-shedding planner: BERC LT-A June 2026 slab bill, next-slab warning, appliance units, IPS backup hours | [Demo](https://mrprobem.github.io/electricity-bill-planner-bd/) |
 | [farmer-haat-price-advisor](https://github.com/MrProbeM/farmer-haat-price-advisor) | Farmer haat net-profit advisor: compare 2-3 markets after transport, commission, loading and spoilage; break-even price, headline-price trap warning | Demo in repo |
+| [CallProof BD](https://github.com/MrProbeM/callproof-bd) | Sales call tracking pilot for BD teams: office-SIM-only Android companion app, missed-call callback board, workspace invites, Telegram alerts. [Live demo](https://mrprobem.github.io/callproof-bd/) | [Article](https://yeasinahammed.com/insights/sales-call-tracking-bangladesh/) |
 
 ## 🛠️ Products and platforms
 
