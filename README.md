@@ -44,6 +44,7 @@ Working single-file demos with labelled sample data and honest limits in each RE
 | [sme-cashflow-forecaster](https://github.com/MrProbeM/sme-cashflow-forecaster) | SME 30-day cashflow forecast with baki credit risk and cash-gap warning | Demo in repo |
 | [garment-payslip-checker](https://github.com/MrProbeM/garment-payslip-checker) | Garment worker payslip checker: basic, house rent, overtime, bonus, deductions — 2023 final wage table + labelled 2026 draft | [Demo](https://mrprobem.github.io/garment-payslip-checker/) |
 | [electricity-bill-planner-bd](https://github.com/MrProbeM/electricity-bill-planner-bd) | Electricity bill + load-shedding planner: BERC LT-A June 2026 slab bill, next-slab warning, appliance units, IPS backup hours | [Demo](https://mrprobem.github.io/electricity-bill-planner-bd/) |
+| [farmer-haat-price-advisor](https://github.com/MrProbeM/farmer-haat-price-advisor) | Farmer haat net-profit advisor: compare 2-3 markets after transport, commission, loading and spoilage; break-even price, headline-price trap warning | Demo in repo |
 
 ## 🛠️ Products and platforms
 
